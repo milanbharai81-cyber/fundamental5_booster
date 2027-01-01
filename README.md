@@ -25,6 +25,7 @@ The Employee Management System is a menu-driven Python console application. It d
 OOP_Wrapper_Employee_Management_System/
 ├── main.py
 └── README.md
+└── output.png
 ```
 
 ## 4. Classes
